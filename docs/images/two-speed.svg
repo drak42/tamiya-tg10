@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" width="860" height="300" font-family="Helvetica,Arial,sans-serif" role="img"><title>Two-speed shift screw</title><desc>Tightening shifts later, loosening shifts earlier</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="860" height="300" rx="10" fill="#f8fafc"/>
+<text x="24" y="34" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">Two-speed shift screw</text>
+<circle cx="180" cy="165" r="78" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+<circle cx="180" cy="165" r="16" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+<rect x="172" y="72" width="16" height="58" rx="2" fill="#fbbf24" stroke="#92400e" stroke-width="1.5"/>
+<text x="180" y="64" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Shift screw, reached from above</text>
+<path d="M205 80 A40 40 0 0 1 205 120" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+<text x="180" y="262" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Two-speed clutch on the main shaft</text>
+<rect x="330" y="60" width="500" height="54" rx="8" fill="#fde68a" stroke="#64748b" stroke-width="1.5"/>
+<text x="350" y="83" font-size="14.5" fill="#0f172a" text-anchor="start" font-weight="700">Tighten (clockwise)</text>
+<text x="350" y="102" font-size="13" fill="#1e293b" text-anchor="start" font-weight="400">Changes up LATER, at higher engine speed</text>
+<rect x="330" y="124" width="500" height="54" rx="8" fill="#bbf7d0" stroke="#64748b" stroke-width="1.5"/>
+<text x="350" y="147" font-size="14.5" fill="#0f172a" text-anchor="start" font-weight="700">Loosen (anticlockwise)</text>
+<text x="350" y="166" font-size="13" fill="#1e293b" text-anchor="start" font-weight="400">Changes up EARLIER, at lower engine speed</text>
+<rect x="330" y="188" width="500" height="54" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="350" y="211" font-size="14.5" fill="#0f172a" text-anchor="start" font-weight="700">Aim</text>
+<text x="350" y="230" font-size="13" fill="#1e293b" text-anchor="start" font-weight="400">About 80% of maximum engine speed (TG10R manual)</text>
+<text x="24" y="286" font-size="12.5" fill="#475569" text-anchor="start" font-weight="400">The English text in the TG10R manual can be read the other way round. The Japanese text and the Mk.2 manual agree with this drawing.</text>
+</svg>
